@@ -1,0 +1,89 @@
+[debug] [2025-10-18T17:15:20.189Z] ----------------------------------------------------------------------
+[debug] [2025-10-18T17:15:20.192Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Computec\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-10-18T17:15:20.193Z] CLI Version:   14.20.0
+[debug] [2025-10-18T17:15:20.193Z] Platform:      win32
+[debug] [2025-10-18T17:15:20.193Z] Node Version:  v22.14.0
+[debug] [2025-10-18T17:15:20.193Z] Time:          Sat Oct 18 2025 20:15:20 GMT+0300 (Eastern European Summer Time)
+[debug] [2025-10-18T17:15:20.193Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  E:\projcets\CSS\sidebars
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-10-18T17:15:32.048Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-18T17:15:32.048Z] > authorizing via signed-in user (ihabkheriza@gmail.com)
+[debug] [2025-10-18T17:15:32.050Z] Checked if tokens are valid: true, expires at: 1760811204011
+[debug] [2025-10-18T17:15:32.050Z] Checked if tokens are valid: true, expires at: 1760811204011
+[debug] [2025-10-18T17:15:32.052Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-10-18T17:15:32.710Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-10-18T17:15:32.710Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Hosting Setup
+[debug] [2025-10-18T17:15:38.112Z] Checked if tokens are valid: true, expires at: 1760811204011
+[debug] [2025-10-18T17:15:38.113Z] Checked if tokens are valid: true, expires at: 1760811204011
+[debug] [2025-10-18T17:15:38.113Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a [none]
+[debug] [2025-10-18T17:15:38.524Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a 200
+[debug] [2025-10-18T17:15:38.525Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a {"projectId":"bootsrap-8788a","projectNumber":"305533084919","displayName":"bootsrap","name":"projects/bootsrap-8788a","resources":{"hostingSite":"bootsrap-8788a"},"state":"ACTIVE","etag":"1_44a79117-8bde-4cfb-bd0b-3c6ce2f96e3c"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[debug] [2025-10-18T17:23:18.890Z] ----------------------------------------------------------------------
+[debug] [2025-10-18T17:23:18.894Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Computec\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-10-18T17:23:18.895Z] CLI Version:   14.20.0
+[debug] [2025-10-18T17:23:18.895Z] Platform:      win32
+[debug] [2025-10-18T17:23:18.895Z] Node Version:  v22.14.0
+[debug] [2025-10-18T17:23:18.896Z] Time:          Sat Oct 18 2025 20:23:18 GMT+0300 (Eastern European Summer Time)
+[debug] [2025-10-18T17:23:18.896Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  E:\projcets\CSS\sidebars\Hosting
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-10-18T17:23:28.647Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-18T17:23:28.648Z] > authorizing via signed-in user (ihabkheriza@gmail.com)
+[debug] [2025-10-18T17:23:28.649Z] Checked if tokens are valid: true, expires at: 1760811204011
+[debug] [2025-10-18T17:23:28.649Z] Checked if tokens are valid: true, expires at: 1760811204011
+[debug] [2025-10-18T17:23:28.651Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a [none]
+[debug] [2025-10-18T17:23:29.246Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a 200
+[debug] [2025-10-18T17:23:29.247Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a {"projectId":"bootsrap-8788a","projectNumber":"305533084919","displayName":"bootsrap","name":"projects/bootsrap-8788a","resources":{"hostingSite":"bootsrap-8788a"},"state":"ACTIVE","etag":"1_44a79117-8bde-4cfb-bd0b-3c6ce2f96e3c"}
+[info] i  Using project bootsrap-8788a (bootsrap) . 
+[info] 
+=== Hosting Setup
+[debug] [2025-10-18T17:23:29.623Z] Checked if tokens are valid: true, expires at: 1760811204011
+[debug] [2025-10-18T17:23:29.624Z] Checked if tokens are valid: true, expires at: 1760811204011
+[debug] [2025-10-18T17:23:29.624Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a [none]
+[debug] [2025-10-18T17:23:29.948Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a 200
+[debug] [2025-10-18T17:23:29.948Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/bootsrap-8788a {"projectId":"bootsrap-8788a","projectNumber":"305533084919","displayName":"bootsrap","name":"projects/bootsrap-8788a","resources":{"hostingSite":"bootsrap-8788a"},"state":"ACTIVE","etag":"1_44a79117-8bde-4cfb-bd0b-3c6ce2f96e3c"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
